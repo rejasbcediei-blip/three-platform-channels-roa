@@ -1,9 +1,13 @@
-# 三平台数据汇总 · WorkBuddy Skill 3.1.3
+# 三平台数据汇总 · WorkBuddy Skill 3.1.4
 
-[下载完整安装包](https://raw.githubusercontent.com/rejasbcediei-blip/three-platform-channels-roa/main/three-platform-channels-roa-3.1.3-GitHub.zip) · 解压后进入 three-platform-channels-roa 文件夹，根目录包含 SKILL.md、脚本、说明和合成数据测试。
+[下载 3.1.4 安装包](https://raw.githubusercontent.com/rejasbcediei-blip/three-platform-channels-roa/main/three-platform-channels-roa-3.1.4.zip) · [旧版 3.1.3](https://raw.githubusercontent.com/rejasbcediei-blip/three-platform-channels-roa/main/three-platform-channels-roa-3.1.3-GitHub.zip)
 
-## 发给 WorkBuddy 的安装指令
+## 给 WorkBuddy 的安装测试指令
 
-> 请下载 https://raw.githubusercontent.com/rejasbcediei-blip/three-platform-channels-roa/main/three-platform-channels-roa-3.1.3-GitHub.zip 并解压，确认 SKILL.md 版本为 3.1.3。备份已有同名技能，将包含 SKILL.md 的目录安装到本机 WorkBuddy 技能目录。按包内 README.md 创建 Python 虚拟环境，安装 requirements.txt 中的依赖，运行 tests/smoke.py。报告安装路径、识别版本和两轮测试结果。不要登录业务平台、修改正式表格或启动定时任务。
+> 下载 https://raw.githubusercontent.com/rejasbcediei-blip/three-platform-channels-roa/main/three-platform-channels-roa-3.1.4.zip ，解压并核对 SKILL.md 版本。先备份同名技能，再将包含 SKILL.md 的文件夹安装到本机 WorkBuddy 技能目录。按包内 README.md 创建虚拟环境、安装依赖并执行 tests/smoke.py，报告两轮离线测试结果。不要启动定时任务。
 
-测试使用虚拟视频和两条加热计划，覆盖首次写入、同路径更新及备份。实际采集需另行指定账号、日期和目标工作簿。
+## 真实采集
+
+> 调用 three-platform-channels-roa 3.1.4。仅采集【作者完整名称】在【开始日期】至【结束日期】的数据，核对三平台筛选条件，下载、解析、匹配并在备份后回填【测试表路径】。保留其他作者和日期的数据，报告覆盖情况与异常。作者或日期缺失时先询问，只有明确指定“全部作者”才全选。禁止实际投流和定时任务。
+
+离线测试使用合成数据。真实采集需要本机登录及目标表格。
